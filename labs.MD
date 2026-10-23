@@ -10,3 +10,5 @@ ai helped a really bit with this one
 
 lab4. 15/10/26:https://colab.research.google.com/drive/1nQCg0gohXl-Vn18n29httTwqSmmeGkdM
 no ai this time, only teamwork with my classmate
+
+lab5 https://colab.research.google.com/drive/1lQYUm2IzX6OpEi5bCVyoWqDC4lr6WdzQ?usp=sharing
